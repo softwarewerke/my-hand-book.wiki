@@ -1,6 +1,6 @@
 ## Active Profiles
 
-   --spring.profiles.active=dev
+    --spring.profiles.active=dev
 
 ## Restcontroller mapping
 
