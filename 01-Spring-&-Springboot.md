@@ -2,16 +2,32 @@
 
     --spring.profiles.active=dev
 
-## Restcontroller mapping
+## Rest controller mapping
 
 ```
 @RestController
-public class DelayController {
+@RequestMapping("/api")
+public class DelayController2 {
 
-    @GetMapping("/delay")
-    public ResponseEntity<?> delay(@RequestParam(required = false) Integer delayMs) throws InterruptedException {
-        Thread.sleep(delayMs == null ? 0 : delayMs);
-        return ResponseEntity.ok().build();
+    @GetMapping("/hello/{name}")
+    public ResponseEntity<String> hello(
+            String name,
+            @RequestParam(required = false) String text) throws InterruptedException {
+        return ResponseEntity.ok().body(name+text);
     }
 }
 ```
+
+## Swagger 
+
+```
+# application.yml
+springdoc.swagger-ui.path: /swagger-ui
+
+        <dependency>
+            <groupId>org.springdoc</groupId>
+            <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
+            <version>2.1.0</version>
+        </dependency>
+``
+
