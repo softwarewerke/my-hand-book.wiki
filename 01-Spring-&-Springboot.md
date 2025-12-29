@@ -24,6 +24,7 @@ public class DelayController2 {
 # application.yml
 springdoc.swagger-ui.path: /swagger-ui
 
+<!-- pom.xml -->
 <dependency>
    <groupId>org.springdoc</groupId>
    <artifactId>springdoc-openapi-starter-webmvc-ui</artifactId>
