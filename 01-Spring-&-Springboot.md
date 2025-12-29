@@ -4,7 +4,7 @@
 
 ## Restcontroller mapping
 
-<code>
+<pre>
 @RestController
 public class DelayController {
 
@@ -14,4 +14,4 @@ public class DelayController {
         return ResponseEntity.ok().build();
     }
 }
-</code>
+</pre>
